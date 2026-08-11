@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Video Editing Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">🎬</div>
+        <div><strong>Video Editing</strong><span>Academy</span></div>
+      </div>
+      <div class="sidebar-progress">
+        <div class="progress-row"><span>Course progress</span><b id="progressText">0%</b></div>
+        <div class="progress-track"><i id="progressBar"></i></div>
+      </div>
+      <nav id="lessonNav" aria-label="Lessons"></nav>
+      <div class="sidebar-footer">30 lessons • Beginner → Pro</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="crumbs"><span>Video Editing Academy</span><b>›</b><span id="crumbLesson">Lesson 1</span></div>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☀️</button>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">🎬 COMPLETE VIDEO EDITING COURSE</p>
+          <h1>Learn to edit.<br><span>Create. Get paid.</span></h1>
+          <p class="hero-copy">A practical 30-lesson roadmap covering editing, storytelling, color, audio, motion graphics, AI workflows, YouTube, Shorts and freelancing.</p>
+          <div class="hero-actions">
+            <button class="primary" id="continueBtn">Continue learning →</button>
+            <button class="secondary" id="resetBtn">Reset progress</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="ring"><strong id="ringNumber">0%</strong><span>complete</span></div>
+          <div><b id="completedCount">0</b> / 30 lessons</div>
+          <small>Keep practicing every day.</small>
+        </div>
+      </section>
+
+      <section class="stats">
+        <article><span>📚</span><div><b>30</b><small>Lessons</small></div></article>
+        <article><span>🎯</span><div><b>30</b><small>Projects & challenges</small></div></article>
+        <article><span>💼</span><div><b>1</b><small>Freelance system</small></div></article>
+        <article><span>🚀</span><div><b>90</b><small>Day growth plan</small></div></article>
+      </section>
+
+      <section class="course-head">
+        <div><p class="eyebrow">YOUR ROADMAP</p><h2>30 lessons from zero to freelance editor</h2></div>
+        <label class="search"><span>⌕</span><input id="searchInput" placeholder="Search lessons, topics..." /></label>
+      </section>
+
+      <section class="lesson-grid" id="lessonGrid"></section>
+
+      <section class="lesson-view" id="lessonView" hidden>
+        <button class="back-btn" id="backBtn">← Back to lessons</button>
+        <div id="lessonContent"></div>
+      </section>
+
+      <footer>
+        <div><strong>🎬 Video Editing Academy</strong><span>Learn by doing.</span></div>
+        <span>Your progress is saved on this device.</span>
+      </footer>
+    </main>
+  </div>
+  <div class="overlay" id="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
